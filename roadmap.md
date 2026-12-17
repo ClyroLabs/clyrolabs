@@ -13,3 +13,11 @@
 - [x] Corrigir proporção da ALAS e alinhar os três ícones do Impulse Campina.
 - [x] Adicionar atalho Validações nos cinco idiomas.
 - [x] Verificar logo, alinhamento e navegação em computador e celular, nos cinco idiomas.
+
+# Código no GitHub
+- [x] Reconectar a autorização expirada do GitHub.
+- [x] Salvar a versão atual em ClyroLabs/clyrolabs e conferir o commit remoto — 137 arquivos verificados na main, commit 4ee6ea791445eb154f9f973956e2f9c68984582d.
+
+# Imagens na Vercel
+- [x] Guardar as mídias usadas junto do código.
+- [x] Verificar a página e enviar a correção ao GitHub.

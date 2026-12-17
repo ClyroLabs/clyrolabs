@@ -32,3 +32,4 @@ use the editor.
 ## Architecture
 - Keep the imported Clyro landing markup and translations in `src/clyro`; initialize browser behavior with a cleanup-enabled React effect to preserve source fidelity without duplicate listeners.
 - Preserve the existing FormSubmit contact destination during migration; do not add a new persistence provider without an explicit change request.
+- Serve every media file the pages use from `public/` at its original path (not Lovable asset pointers); the site is also deployed outside Lovable (Vercel via GitHub), where `/__l5e/` URLs return 404.
