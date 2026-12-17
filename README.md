@@ -1,16 +1,24 @@
-## Hi there 👋
+# Clyro Worldwide Welcome
 
-<!--
-**ClyroLabs/clyrolabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Quero importar a landing page da Clyro Labs que está no repositório Git
 
-Here are some ideas to get you started:
+This project was built with [Lovable](https://lovable.dev).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/cfa88520-ab98-408c-85c1-4d84bcc8bc31).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
+```
