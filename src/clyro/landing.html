@@ -1,0 +1,1374 @@
+
+    
+    <canvas id="particles-canvas"></canvas>
+
+    
+    <header class="header-main" id="navbar">
+        <div class="header-container">
+            <div class="header-content">
+
+                
+                <div class="header-logo-wrapper">
+                    <a href="/" aria-label="Clyro Labs - Página Inicial" class="header-logo-link">
+                        <div class="logo-glow-container header-logo-container">
+                            <div class="logo-glow-ring static"></div>
+                            <img class="styled-logo" src="/images/clyro-labs-logo-final.png" alt="Logo Clyro Labs">
+                        </div>
+                    </a>
+                </div>
+
+                
+                <nav class="header-nav" id="nav-menu">
+                    <a href="#inicio" class="header-nav-link" data-i18n="nav_inicio">Início</a>
+                    <a href="#conheca-clyro" class="header-nav-link" data-i18n="nav_conheca">Conheça a Clyro</a>
+                    <a href="#solucoes" class="header-nav-link" data-i18n="nav_solucoes">Soluções</a>
+                    
+                    <a href="#clyro-med" class="header-nav-link" data-i18n="nav_destaques">Destaques</a>
+                    <a href="#sobre" class="header-nav-link" data-i18n="nav_sobre">Sobre</a>
+                    <a href="#validacoes" class="header-nav-link header-nav-validations" data-i18n="nav_validacoes">Validações</a>
+                    <span class="nav-divider"></span>
+                    <a class="header-nav-link header-nav-highlight header-nav-clyro-med nav-highlight-disabled">
+                        <span class="nav-highlight-dot"></span>
+                        <span data-i18n="nav_med">Clyro Med</span>
+                    </a>
+                    <a href="https://mobipassinvestors.clyrolabs.tech" target="_blank" rel="noopener noreferrer"
+                        class="header-nav-link header-nav-highlight header-nav-mobipass">
+                        <span class="nav-highlight-dot"></span>
+                        <span data-i18n="nav_mobipass">MobiPass</span>
+                    </a>
+                    <span role="link" aria-disabled="true"
+                        class="header-nav-link header-nav-highlight header-nav-quantum nav-highlight-disabled">
+                        <span class="nav-highlight-dot"></span>
+                        <span class="quantum-text" data-i18n="nav_quantum">Clyro Quantum</span>
+                    </span>
+                </nav>
+
+                
+                <div class="header-cta">
+                    <a href="#contato" class="header-cta-btn" data-i18n="cta_start">
+                        Começar Agora
+                    </a>
+                </div>
+
+                
+                <div class="header-mobile-btn">
+                    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false"
+                        aria-label="Abrir menu principal">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+
+    
+    <section class="hero" id="inicio">
+        
+        <video class="hero-video" muted loop playsinline preload="metadata" poster="/dragon-hologram.jpg">
+            <source src="/clyroengineia.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5.
+        </video>
+        
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge animate-fade-up">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                    </svg>
+                    <span data-i18n="hero_badge">Bem-vindo ao Futuro da Tecnologia</span>
+                </span>
+                <h1 class="hero-title animate-fade-up delay-1">
+                    <span data-i18n="hero_title_1">Arquitetura de</span><br><span class="text-gradient" data-i18n="hero_title_2">Inteligência Híbrida:</span><br><span
+                        class="hero-subtitle-small" data-i18n="hero_subtitle">Onde a Inteligência encontra a Criatividade
+                        humana</span>
+                </h1>
+                <p class="hero-description animate-fade-up delay-2" data-i18n="hero_desc">
+                    A Clyro Labs não é apenas uma desenvolvedora. Somos uma <strong>Holding de Tecnologia</strong> e um
+                    motor de <strong>Entrega Imediata</strong>. Combinamos o poder de processamento da IA Generativa com
+                    algoritmos prontos para o futuro quântico (<strong>Quantum-Ready</strong>), oferecendo soluções
+                    modulares que fundem Design, Tecnologia e Entretenimento em escala global.
+                </p>
+                <div class="hero-actions animate-fade-up delay-3">
+                    <a href="#conheca-clyro" class="btn btn-primary btn-lg" data-i18n="hero_btn_explore">
+                        Explorar o Ecossistema
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#core-technology" class="btn btn-outline btn-lg" data-i18n="hero_btn_agent">Acessar Clyro Agent Core</a>
+                </div>
+            </div>
+
+            
+            <div class="hero-image animate-fade-up delay-2">
+                <div class="hologram-container">
+                    <div class="hologram-frame">
+                        <img src="/dragon-hologram.jpg" alt="Dragon Hologram - Clyro Labs Innovation"
+                            class="hologram-image" fetchpriority="high" decoding="async" width="1024" height="1024">
+                        <div class="hologram-overlay"></div>
+                        <div class="hologram-scanline"></div>
+                        <div class="hologram-glow"></div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="hero-stats animate-fade-up delay-4">
+                <div class="scroll-indicator-container">
+                    <div class="scroll-mouse">
+                        <div class="scroll-wheel"></div>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                                <polyline points="16 7 22 7 22 13"></polyline>
+                            </svg>
+                        </div>
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label" data-i18n="stat_projects">Projetos Ativos</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <span class="stat-number">5K+</span>
+                        <span class="stat-label" data-i18n="stat_users">Usuários</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label" data-i18n="stat_support">Suporte</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label" data-i18n="stat_uptime">Uptime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-glow"></div>
+    </section>
+
+    
+    <section class="deep-space-section section-padding-lg" id="core-technology">
+        <div class="container">
+            <div class="premium-section-header animate-fade-up">
+                <span class="premium-section-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83" />
+                    </svg>
+                    <span data-i18n="core_badge">Core Technology</span>
+                </span>
+                <h2 class="premium-section-title" data-i18n="core_title">
+                    O Motor Clyro
+                </h2>
+                <p class="premium-section-description" data-i18n="core_desc">
+                    Diferente de roadmaps tradicionais de 24 meses, a Clyro Labs opera sob uma arquitetura de
+                    microsserviços modulares. Nossos "Agentes" já estão treinados e implantados.
+                </p>
+            </div>
+
+            
+            <div class="blueprint-container animate-fade-up delay-1 mb-4rem">
+                <div class="tech-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                    </svg>
+                    <span data-i18n="immediate_delivery_badge">A Vantagem da Entrega Imediata</span>
+                </div>
+                <div class="grid-auto-fit-280">
+                    <div class="glass-card">
+                        <div class="glass-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7" />
+                                <rect x="14" y="3" width="7" height="7" />
+                                <rect x="14" y="14" width="7" height="7" />
+                                <rect x="3" y="14" width="7" height="7" />
+                            </svg>
+                        </div>
+                        <h3 class="glass-card-title" data-i18n="plug_play_title">Plug & Play</h3>
+                        <p class="glass-card-description" data-i18n="plug_play_desc">
+                            Módulos de IA para Saúde, Finanças e Entretenimento prontos para acoplar em qualquer
+                            API.
+                        </p>
+                    </div>
+
+                    <div class="glass-card">
+                        <div class="glass-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                <path d="M2 17l10 5 10-5" />
+                                <path d="M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <h3 class="glass-card-title" data-i18n="unified_design_title">Design System Unificado</h3>
+                        <p class="glass-card-description" data-i18n="unified_design_desc">
+                            Interfaces UI/UX geradas proceduralmente para manter consistência visual de alta
+                            fidelidade instantaneamente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="premium-section-header animate-fade-up mb-3rem">
+                <h3 class="core-section-title">
+                    <span class="fluorescent-blink text-gradient-agent-core" data-i18n="agent_core_title_1">Clyro
+                        Agent Core:</span> <span class="fluorescent-blink text-light" data-i18n="agent_core_title_2">A Orquestração</span>
+                </h3>
+                <p class="premium-section-description core-section-description" data-i18n="agent_core_desc">
+                    O cérebro da operação é o Agent Core, um orquestrador multimodal.
+                </p>
+            </div>
+
+            <div class="core-tech-grid animate-fade-up delay-2">
+                
+                <div class="core-tech-card">
+                    <div class="core-tech-number">01</div>
+                    <div class="core-tech-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                            <polyline points="7.5 4.21 12 6.81 16.5 4.21" />
+                            <polyline points="7.5 19.79 7.5 14.6 3 12" />
+                            <polyline points="21 12 16.5 14.6 16.5 19.79" />
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <div class="core-tech-label" data-i18n="tech_label_1">Neural Memory</div>
+                    <h4 class="core-tech-title" data-i18n="tech_title_1">Memória Vetorial Persistente</h4>
+                    <p class="core-tech-description" data-i18n="tech_desc_1">
+                        O sistema "lembra" de cada interação do usuário, criando uma experiência contínua e
+                        personalizada, armazenada em Vector DBs (Pinecone/Milvus).
+                    </p>
+                </div>
+
+                
+                <div class="core-tech-card">
+                    <div class="core-tech-number">02</div>
+                    <div class="core-tech-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3" />
+                            <path d="M12 1v6m0 6v6" />
+                            <path d="m15.31 3.31 4.24 4.24m-13.1 0L2.21 3.31" />
+                            <path d="m20.79 16.45-4.24 4.24m-9.1 0-4.24-4.24" />
+                            <path d="M23 12h-6m-6 0H1" />
+                        </svg>
+                    </div>
+                    <div class="core-tech-label" data-i18n="tech_label_2">Quantum-Ready</div>
+                    <h4 class="core-tech-title" data-i18n="tech_title_2">Quantum-Hybrid Algorithms</h4>
+                    <p class="core-tech-description" data-i18n="tech_desc_2">
+                        Utilizamos otimização clássica inspirada em quântica para resolver problemas complexos de
+                        logística de dados e tokenomics em milissegundos.
+                    </p>
+                </div>
+
+                
+                <div class="core-tech-card">
+                    <div class="core-tech-number">03</div>
+                    <div class="core-tech-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            <path d="m9 12 2 2 4-4" />
+                        </svg>
+                    </div>
+                    <div class="core-tech-label" data-i18n="tech_label_3">Secure Lock</div>
+                    <h4 class="core-tech-title" data-i18n="tech_title_3">Segurança de Ponta</h4>
+                    <p class="core-tech-description" data-i18n="tech_desc_3">
+                        Criptografia AES-256 em repouso e TLS em trânsito, com governança de dados (RBAC) rigorosa.
+                    </p>
+                </div>
+            </div>
+
+            
+            <div class="animate-fade-up delay-3 flex-center-wrap mt-4rem">
+                <a href="#conheca-clyro" class="btn-premium" data-i18n="hero_btn_explore">
+                    Explorar o Ecossistema
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#clyro-med" class="btn-outline-premium" data-i18n="btn_know_products">
+                    Conhecer Produtos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="deep-space-section section-padding-lg" id="conheca-clyro">
+        <div class="container">
+            <div class="premium-section-header animate-fade-up">
+                <span class="premium-section-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <line x1="12" y1="1" x2="12" y2="5" />
+                        <line x1="12" y1="19" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="7.05" y2="7.05" />
+                        <line x1="16.95" y1="16.95" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="5" y2="12" />
+                        <line x1="19" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="7.05" y2="16.95" />
+                        <line x1="16.95" y1="7.05" x2="19.78" y2="4.22" />
+                    </svg>
+                    <span data-i18n="holding_badge">Holding Structure</span>
+                </span>
+                <h2 class="premium-section-title">
+                    <span class="text-gradient" data-i18n="holding_title">O Ecossistema Clyro Labs</span>
+                </h2>
+                <p class="premium-section-description" data-i18n="holding_desc">
+                    A Clyro Labs atua como a Holding Tecnológica, fornecendo a infraestrutura para suas subsidiárias
+                    operacionais.
+                </p>
+            </div>
+
+            
+            <div class="orbital-constellation-container animate-fade-up delay-1">
+                
+                <div class="orbital-center">
+                    <div class="orbital-center-ring"></div>
+                    <div class="orbital-center-core">
+                        <img src="/images/clyro-logo-brain.png" alt="Agent Core" class="orbital-center-logo" loading="lazy">
+                    </div>
+                    <h3 class="orbital-center-title" data-i18n="agent_core_title_1">Clyro Agent Core</h3>
+                    <p class="orbital-center-subtitle" data-i18n="agent_core_subtitle">Orquestração Central</p>
+                </div>
+
+                
+                <div class="orbital-system">
+                    
+                    <div class="orbital-path orbital-path-1">
+                        <div class="orbital-planet orbital-planet-1">
+                            <div class="orbital-planet-inner">
+                                <img src="/images/clyro-med-logo.png" alt="Clyro Med" class="orbital-planet-logo" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="orbital-path orbital-path-2">
+                        <div class="orbital-planet orbital-planet-2">
+                            <div class="orbital-planet-inner">
+                                <img src="/images/mobipass-logo.png" alt="MobiPass" class="orbital-planet-logo" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    
+
+                    
+                    <div class="orbital-path orbital-path-3">
+                        <div class="orbital-planet orbital-planet-3">
+                            <div class="orbital-planet-inner">
+                                <img src="/images/finai-logo.png" alt="FinAI" class="orbital-planet-logo" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="orbital-path orbital-path-4">
+                        <div class="orbital-planet orbital-planet-4">
+                            <div class="orbital-planet-inner">
+                                <img src="/images/clyro-financas-logo.png" alt="Clyro Finanças"
+                                    class="orbital-planet-logo" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    
+
+                    
+                    <div class="orbital-path orbital-path-6">
+                        <div class="orbital-planet orbital-planet-6">
+                            <div class="orbital-planet-inner">
+                                <img src="/images/publik-logo-new.png" alt="Publik" class="orbital-planet-logo" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="animate-fade-up delay-2 flex-center mt-4rem">
+                <a href="#clyro-med" class="btn-premium" data-i18n="btn_explore_products">
+                    Explorar Produtos
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title"><span data-i18n="about_title_1">Sobre a</span> <span class="text-gradient" data-i18n="about_title_2">Clyro Labs AI</span></h2>
+                <p class="section-description" data-i18n="about_desc">
+                    Somos pioneiros na revolução tecnológica, combinando IA de ponta, computação quântica e soluções
+                    de
+                    saúde digital para criar um futuro melhor e mais acessível para todos.
+                </p>
+                <div class="section-cta-wrapper">
+                    <a href="https://drive.google.com/file/d/1ynNaRes_oIZopmPabLkR7WmPfcJvyWtK/view?usp=drive_link"
+                        target="_blank" rel="noopener noreferrer" class="btn-premium pitch-deck-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-presentation">
+                            <path d="M2 3h20" />
+                            <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" />
+                            <path d="m7 21 5-5 5 5" />
+                        </svg>
+                        <span data-i18n="pitch_pt">Pitch Deck - PT-Br</span>
+                    </a>
+                    <a href="https://drive.google.com/file/d/17zu5mf9X_bMp_98kn8OFTQYQOqXMPSjR/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer" class="btn-premium pitch-deck-btn btn-glow-blue">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-presentation">
+                            <path d="M2 3h20" />
+                            <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" />
+                            <path d="m7 21 5-5 5 5" />
+                        </svg>
+                        <span data-i18n="pitch_en">Pitch Deck - EN</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pillars-grid">
+                
+                <div class="pillar-card animate-fade-up delay-1">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2" />
+                            <ellipse cx="24" cy="24" rx="22" ry="10" stroke="currentColor" stroke-width="2"
+                                transform="rotate(60 24 24)" />
+                            <ellipse cx="24" cy="24" rx="22" ry="10" stroke="currentColor" stroke-width="2"
+                                transform="rotate(-60 24 24)" />
+                            <ellipse cx="24" cy="24" rx="22" ry="10" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="pillar-title" data-i18n="pillar_title_1">Computação Quântica</h3>
+                    <p class="pillar-description" data-i18n="pillar_desc_1">
+                        Liderando a revolução quântica com tecnologia que processa informações exponencialmente mais
+                        rápido, desbloqueando possibilidades antes impossíveis.
+                    </p>
+                </div>
+
+                
+                <div class="pillar-card animate-fade-up delay-2">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2" />
+                            <circle cx="16" cy="16" r="2" fill="currentColor" />
+                            <circle cx="24" cy="16" r="2" fill="currentColor" />
+                            <circle cx="32" cy="16" r="2" fill="currentColor" />
+                            <circle cx="16" cy="24" r="2" fill="currentColor" />
+                            <circle cx="24" cy="24" r="2" fill="currentColor" />
+                            <circle cx="32" cy="24" r="2" fill="currentColor" />
+                            <circle cx="16" cy="32" r="2" fill="currentColor" />
+                            <circle cx="24" cy="32" r="2" fill="currentColor" />
+                            <circle cx="32" cy="32" r="2" fill="currentColor" />
+                            <path
+                                d="M16 16L24 24M24 16L16 24M24 16L32 24M32 16L24 24M16 24L24 32M24 24L16 32M24 24L32 32M32 24L24 32"
+                                stroke="currentColor" stroke-width="1" />
+                        </svg>
+                    </div>
+                    <h3 class="pillar-title" data-i18n="pillar_title_2">Inteligência Artificial</h3>
+                    <p class="pillar-description" data-i18n="pillar_desc_2">
+                        Nossa biblioteca alimentada por IA abriga apps e serviços inteligentes que aprendem e se
+                        adaptam
+                        às suas necessidades em tempo real.
+                    </p>
+                </div>
+
+                
+                <div class="pillar-card animate-fade-up delay-3">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M24 42C24 42 40 32 40 20C40 14 35 8 28 8C25 8 24 10 24 10C24 10 23 8 20 8C13 8 8 14 8 20C8 32 24 42 24 42Z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M20 24H28" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <path d="M24 20V28" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="pillar-title" data-i18n="pillar_title_3">Telemedicina</h3>
+                    <p class="pillar-description" data-i18n="pillar_desc_3">
+                        Clyro Med oferece uma plataforma completa de saúde digital, conectando pacientes a
+                        profissionais
+                        com tecnologia de ponta e cuidado humanizado.
+                    </p>
+                </div>
+            </div>
+
+            
+            <div class="acceleration-block animate-fade-up" id="validacoes">
+                <div class="acceleration-badge-row">
+                    <span class="accel-eyebrow">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-rocket">
+                            <path
+                                d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                            <path
+                                d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                            <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                            <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                        </svg>
+                        <span data-i18n="accel_badge">Validada pelo Ecossistema</span>
+                    </span>
+                </div>
+
+                <h3 class="acceleration-title">
+                    <span data-i18n="accel_title_1">Uma startup que o mercado</span><br>
+                    <span class="text-gradient" data-i18n="accel_title_2">já reconhece como referência</span>
+                </h3>
+
+                <p class="acceleration-subtitle" data-i18n="accel_subtitle">
+                    A Clyro Labs não é apenas mais uma startup. É uma empresa selecionada, validada e acelerada pelos
+                    maiores programas de inovação do Brasil — colocando-a entre as poucas deeptech nordestinas com
+                    acesso a mentoria global e redes de investimento internacionais.
+                </p>
+
+                
+                <div class="impulse-hero-card">
+                    <div class="impulse-hero-left">
+                        <div class="impulse-rocket-icon">
+                            <img src="/images/impulse-campina-logo.png" alt="Impulse Campina Logo"
+                                class="impulse-logo-img pulse-glow" / loading="lazy">
+                        </div>
+                        <div class="impulse-hero-text">
+                            <div class="impulse-program-label" data-i18n="program_label">Programa de Aceleração</div>
+                            <h4 class="impulse-program-name">Impulse Campina</h4>
+                            <p class="impulse-program-desc" data-i18n="impulse_desc">
+                                Em parceria com a <strong>Fundação Wadhwani</strong> — uma das maiores redes globais de
+                                aceleração de startups, presente em mais de 30 países — o Impulse Campina coloca a Clyro
+                                Labs em contato direto com mentores de classe mundial, metodologias internacionais de
+                                crescimento e acesso privilegiado a investidores globais.
+                            </p>
+                            <div class="impulse-tags">
+                                <span class="impulse-tag">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <path
+                                            d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                        </path>
+                                    </svg>
+                                    <span data-i18n="tag_wadhwani">Rede Global Wadhwani</span>
+                                </span>
+                                <span class="impulse-tag">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="8" r="7"></circle>
+                                        <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                    </svg>
+                                    <span data-i18n="tag_selected">Selecionada 2026</span>
+                                </span>
+                                <span class="impulse-tag">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    <span data-i18n="tag_location">Pocinhos, PB</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="impulse-hero-right">
+                        <div class="impulse-stat">
+                            <span class="impulse-stat-number">30+</span>
+                            <span class="impulse-stat-label">
+                                <span class="stat-highlight" data-i18n="stat_wadhwani">Países na rede Wadhwani</span>
+                            </span>
+                        </div>
+                        <div class="impulse-divider"></div>
+                        <div class="impulse-stat">
+                            <span class="impulse-stat-number">Top</span>
+                            <span class="impulse-stat-label">
+                                <span class="stat-highlight" data-i18n="stat_nordeste">Startup Nordeste Tech</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="programs-grid recognition-programs">
+                    
+                    <div class="program-card">
+                        <div class="program-card-icon program-icon-sebrae">
+                            <img src="/images/sebrae-logo.png" alt="Sebrae Logo" class="program-logo-img pulse-glow" / loading="lazy">
+                        </div>
+                        <div class="program-card-content">
+                            <h5 class="program-name">SEBRAE</h5>
+                            <p class="program-desc" data-i18n="sebrae_desc">Suporte estratégico, capacitação empresarial e acesso à rede de
+                                negócios do maior órgão de apoio às micro e pequenas empresas do Brasil.</p>
+                            <span class="program-badge program-badge-green" data-i18n="badge_active">✓ Programa Ativo</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="program-card">
+                        <div class="program-card-icon program-icon-founders">
+                            <img src="/images/founders-club-logo.jpg" alt="Founders Club Logo" class="program-logo-img pulse-glow" / loading="lazy">
+                        </div>
+                        <div class="program-card-content">
+                            <h5 class="program-name" data-i18n="program_founders">Founders Club</h5>
+                            <p class="program-desc" data-i18n="founders_desc">Selecionada para a edição 2026. Iniciativa exclusiva de aceleração apoiada pelo Notion, voltada para conectar fundadores globais, oferecer mentoria estratégica de escala e fornecer recursos tecnológicos para impulsionar o crescimento de startups.</p>
+                            <span class="program-badge program-badge-cyan" data-i18n="badge_selected_2026">✓ Selecionada 2026</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="program-card recognition-card amcham-recognition-card">
+                        <div class="program-card-icon program-icon-amcham">
+                            <img src="/images/amcham-recognition-2026.png" alt="Selo de reconhecimento Amcham Arena 2026"
+                                class="program-logo-img" width="2000" height="2000" loading="lazy">
+                        </div>
+                        <div class="program-card-content">
+                            <h5 class="program-name" data-i18n="program_amcham">Ecossistema Amcham</h5>
+                            <p class="program-desc" data-i18n="amcham_desc">Reconhecida pelo Amcham Arena 2026, a Clyro Labs integra o ecossistema Amcham, com parceria e apoio para sua trajetória de inovação.</p>
+                            <span class="program-badge program-badge-purple" data-i18n="badge_selected_2026">✓ Selecionada 2026</span>
+                        </div>
+                    </div>
+                    <div class="program-card recognition-card alas-recognition-card">
+                        <div class="program-card-icon program-icon-alas">
+                            <img src="/images/alas-official-hires.png" alt="ALAS — Latin American Startup Alliance" class="alas-program-logo" width="1880" height="1179" loading="lazy">
+                        </div>
+                        <div class="program-card-content">
+                            <h5 class="program-name">ALAS</h5>
+                            <h6 class="alas-program-title">The Next Gen Builder AI Native 2027</h6>
+                            <p class="program-desc" data-i18n="alas_desc">A Clyro Labs foi selecionada para o programa de aceleração The Next Gen Builder AI Native 2027 da ALAS.</p>
+                            <span class="program-badge program-badge-cyan" data-i18n="badge_selected_2027">✓ Selecionada 2027</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="credibility-bar">
+                    
+                    <span class="credibility-lock-icon" aria-hidden="true">
+                        <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            
+                            <path d="M5.5 8V6C5.5 3.79 7.01 2 9 2C10.99 2 12.5 3.79 12.5 6V8" stroke="currentColor"
+                                stroke-width="1.3" />
+                            
+                            <rect x="3" y="8" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.3" />
+                            
+                            <circle cx="9" cy="12" r="1.2" fill="currentColor" />
+                            
+                            <path d="M9 13.2V15" stroke="currentColor" stroke-width="1" />
+                            
+                            <path d="M3 10.5H1.5M3 13.5H1.5" stroke="currentColor" stroke-width="0.8" opacity="0.5" />
+                            <path d="M15 10.5H16.5M15 13.5H16.5" stroke="currentColor" stroke-width="0.8"
+                                opacity="0.5" />
+                        </svg>
+                    </span>
+                    <span class="credibility-text" data-i18n="credibility_footer">Empresa registrada · CNPJ 65.950.163/0001-80 · Pocinhos, PB · Fundada
+                        2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="deep-space-section product-showcase" id="clyro-med">
+        <div class="container">
+            <div class="premium-section-header animate-fade-up">
+                <div class="product-logo-container">
+                    <img src="/images/clyro-med-logo.png" alt="Clyro Med Logo" class="product-logo" loading="lazy">
+                </div>
+                <h2 class="premium-section-title">
+                    <span class="text-gradient" data-i18n="med_title">Clyro Med | Telemedicina & Prevenção</span>
+                </h2>
+                <p class="premium-section-description" data-i18n="med_desc">
+                    A saúde do futuro, hoje. Una cuidado médico e monitoramento de dados em um só lugar.
+                </p>
+            </div>
+
+            <div class="product-features-grid animate-fade-up delay-1">
+                
+                <div class="product-feature-card">
+                    <div class="product-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                            <circle cx="12" cy="12" r="3" />
+                        </svg>
+                    </div>
+                    <h3 class="product-feature-title" data-i18n="med_feature_title_1">IA de Saúde</h3>
+                    <p class="product-feature-description" data-i18n="med_feature_desc_1">
+                        Insights automáticos sobre sono, humor e métricas de saúde para monitoramento contínuo e
+                        personalizado.
+                    </p>
+                </div>
+
+                
+                <div class="product-feature-card">
+                    <div class="product-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </div>
+                    <h3 class="product-feature-title" data-i18n="pillar_title_3">Telemedicina</h3>
+                    <p class="product-feature-description" data-i18n="med_feature_desc_2">
+                        Agendamento rápido e perfis profissionais detalhados para consultas médicas online com
+                        qualidade.
+                    </p>
+                </div>
+
+                
+                <div class="product-feature-card">
+                    <div class="product-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                            <circle cx="12" cy="12" r="10" />
+                        </svg>
+                    </div>
+                    <h3 class="product-feature-title" data-i18n="med_feature_title_3">Engajamento</h3>
+                    <p class="product-feature-description" data-i18n="med_feature_desc_3">
+                        Gamificação com pontos e níveis para sua evolução na jornada de saúde e bem-estar.
+                    </p>
+                </div>
+
+                
+                <div class="product-feature-card">
+                    <div class="product-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3 class="product-feature-title" data-i18n="med_feature_title_4">Tech</h3>
+                    <p class="product-feature-description" data-i18n="med_feature_desc_4">
+                        Design responsivo e ultrarrápido com React/Vite para uma experiência premium em qualquer
+                        dispositivo.
+                    </p>
+                </div>
+            </div>
+
+            
+            <div class="animate-fade-up delay-2 flex-center mt-3rem">
+                <a href="https://clyromed.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-premium" data-i18n="btn_access_med">
+                    Acessar Clyro Med
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="deep-space-section product-showcase" id="mobipass">
+        <div class="container">
+            <div class="premium-section-header animate-fade-up">
+                <div class="product-logo-container">
+                    <img src="/images/mobipass-logo.png" alt="MobiPass Logo" class="product-logo" loading="lazy">
+                </div>
+                <h2 class="premium-section-title">
+                    <span
+                        style="background: linear-gradient(90deg, #06b6d4, #38bdf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Mobi</span>Pass
+                    <span data-i18n="mobi_title">| Passaporte de Mobilidade Global</span>
+                </h2>
+                <p class="premium-section-description" data-i18n="mobi_desc">
+                    Revolucionando a mobilidade urbana com tecnologia de ponta e experiência premium.
+                </p>
+            </div>
+
+            <div class="product-features-grid grid-cols-3 animate-fade-up delay-1">
+                
+                <div class="product-feature-card">
+                    <div class="product-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            <path d="m9 12 2 2 4-4" />
+                        </svg>
+                    </div>
+                    <h3 class="product-feature-title" data-i18n="mobi_feature_title_1">MaaS Private-First</h3>
+                    <p class="product-feature-description" data-i18n="mobi_feature_desc_1">
+                        Mobility as a Service com foco total em privacidade e segurança de dados do usuário.
+                    </p>
+                </div>
+
+                
+                <div class="product-feature-card">
+                    <div class="product-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                            <circle cx="12" cy="13" r="4" />
+                        </svg>
+                    </div>
+                    <h3 class="product-feature-title" data-i18n="mobi_feature_title_2">Integração Mobilidade + Turismo</h3>
+                    <p class="product-feature-description" data-i18n="mobi_feature_desc_2">
+                        Une mobilidade urbana e turismo premium em uma única plataforma integrada.
+                    </p>
+                </div>
+
+                
+                <div class="product-feature-card">
+                    <div class="product-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                        </svg>
+                    </div>
+                    <h3 class="product-feature-title" data-i18n="mobi_feature_title_3">Otimização de Receita</h3>
+                    <p class="product-feature-description" data-i18n="mobi_feature_desc_3">
+                        Maximiza receita e oferece experiência superior através de inteligência de dados.
+                    </p>
+                </div>
+            </div>
+
+            
+            <div class="animate-fade-up delay-2 flex-center mt-3rem">
+                <a href="https://mobipassinvestors.clyrolabs.tech" target="_blank" rel="noopener noreferrer"
+                    class="btn-premium" data-i18n="btn_know_mobi">
+                    Conhecer MobiPass
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="solutions" id="solucoes">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title"><span data-i18n="sol_title_1">Nossas</span> <span class="text-gradient" data-i18n="nav_solucoes">Soluções</span></h2>
+                <p class="section-description" data-i18n="sol_desc">
+                    Produtos inovadores que combinam tecnologia de ponta com design intuitivo para transformar a
+                    maneira
+                    como você interage com o mundo digital.
+                </p>
+            </div>
+
+            <div class="solutions-features">
+                <div class="feature-row koda-feature-row animate-fade-up" id="koda">
+                    <div class="feature-content">
+                        <div class="feature-badge koda-feature-badge" data-i18n="koda_subtitle">Sistemas de Aprendizagem de Elite</div>
+                        <h3 class="feature-title text-gradient">Koda</h3>
+                        <p class="feature-description" data-i18n="koda_desc">Ecossistema educacional avançado focado na tríade tecnológica do futuro: Inteligência Artificial, Web3 e Computação Quântica. Uma plataforma robusta desenhada para líderes da nova era digital.</p>
+                        <a href="https://koda.clyrolabs.tech" target="_blank" rel="noopener noreferrer" class="btn btn-cyan">
+                            <span data-i18n="btn_know_koda">Conhecer o Koda</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                    <div class="koda-official-image-container">
+                        <img src="/images/koda-official-logo.png" alt="Koda — logo oficial" class="koda-official-image" width="1024" height="1536" loading="lazy" decoding="async">
+                    </div>
+                </div>
+
+                
+
+                
+
+                
+
+                
+                <div class="feature-row finai-row animate-fade-up">
+                    <div class="feature-content">
+                        <div class="feature-badge" style="background: rgba(6, 182, 212, 0.1); border-color: rgba(6, 182, 212, 0.3); color: #06b6d4;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <path d="m9 12 2 2 4-4"></path>
+                            </svg>
+                            <span data-i18n="finai_badge">CFO Digital com IA</span>
+                        </div>
+                        <h3 class="feature-title" style="background: linear-gradient(to right, #e2e8f0, #06b6d4); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;"><span style="-webkit-text-fill-color: #0d1b4a; text-shadow: 0 0 20px rgba(13, 27, 74, 0.4);">Fin</span>.<span style="-webkit-text-fill-color: #06b6d4; text-shadow: 0 0 20px rgba(6, 182, 212, 0.5);">AI</span></h3>
+                        <p class="feature-description" data-i18n="finai_desc">
+                            Ecossistema de <strong style="color: #06b6d4;">CFO Digital</strong> que utiliza IA
+                            Preditiva e Open Finance para automatizar a burocracia financeira e gerar insights
+                            estratégicos para PMEs, transformando dados em decisões inteligentes.
+                        </p>
+                        <ul class="feature-list">
+                            <li data-i18n="finai_list_1">IA Preditiva Financeira</li>
+                            <li data-i18n="finai_list_2">Open Finance Integrado</li>
+                            <li data-i18n="finai_list_3">Automação de Gestão PME</li>
+                            <li data-i18n="finai_list_4">Insights Estratégicos em Tempo Real</li>
+                        </ul>
+                        <a href="https://finai.clyrolabs.tech" target="_blank" rel="noopener noreferrer" class="btn btn-cyan" style="background: linear-gradient(135deg, #0d1b4a, #06b6d4); border: none; box-shadow: 0 0 20px rgba(6, 182, 212, 0.3);">
+                            <span data-i18n="btn_access_finai">Acessar FinAI</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="feature-image-container tilt-effect" data-color="#06b6d4">
+                        <img src="/images/finai-logo.png" alt="FinAI - CFO Digital com IA" class="feature-img-asset" loading="lazy"
+                            decoding="async" style="object-fit: contain; padding: 2rem; background: rgba(13, 27, 74, 0.05); border-radius: 1rem;">
+                        <div class="glow-effect" style="background: radial-gradient(circle, rgba(6, 182, 212, 0.2), rgba(13, 27, 74, 0.1), transparent 70%);">
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="feature-row reverse animate-fade-up">
+                    <div class="feature-content">
+                        <div class="feature-badge" style="background: rgba(37, 99, 235, 0.1); border-color: rgba(37, 99, 235, 0.3); color: #3b82f6;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                            <span data-i18n="financas_badge">Inteligência Financeira Preditiva</span>
+                        </div>
+                        <h3 class="feature-title" style="background: linear-gradient(to right, #e2e8f0, #3b82f6); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Clyro <span style="-webkit-text-fill-color: #3b9cf4; text-shadow: 0 0 20px rgba(59, 156, 244, 0.5);">Finanças</span></h3>
+                        <p class="feature-description" data-i18n="financas_desc">
+                            Plataforma de gestão financeira alimentada por IA. Analise dados complexos e planeje com
+                            precisão algorítmica para obter <strong style="color: #3b82f6;">clareza absoluta</strong> sobre seu patrimônio e decisões
+                            estratégicas.
+                        </p>
+                        <ul class="feature-list">
+                            <li data-i18n="financas_list_1">Gestão Patrimonial com IA</li>
+                            <li data-i18n="financas_list_2">Planejamento Estratégico Preditivo</li>
+                            <li data-i18n="financas_list_3">Análise de Dados em Tempo Real</li>
+                            <li data-i18n="financas_list_4">Precisão Algorítmica Avançada</li>
+                        </ul>
+                        <a href="https://clyrofinancas.clyrolabs.tech/" target="_blank" rel="noopener noreferrer" class="btn btn-cyan" style="background: linear-gradient(135deg, #2563eb, #3b9cf4); border: none; box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);">
+                            <span data-i18n="btn_manage_finances">Gerenciar Finanças</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="feature-image-container tilt-effect" data-color="#2563eb">
+                        <img src="/images/clyro-financas-logo.png" alt="Clyro Finanças" class="feature-img-asset" loading="lazy"
+                            decoding="async" style="object-fit: contain; padding: 2rem; background: rgba(37, 99, 235, 0.03); border-radius: 1rem;">
+                        <div class="glow-effect" style="background: radial-gradient(circle, rgba(59, 156, 244, 0.2), rgba(37, 99, 235, 0.1), transparent 70%);">
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="feature-row animate-fade-up">
+                    <div class="feature-content">
+                        <div class="feature-badge" style="background: rgba(6, 182, 212, 0.1); border-color: rgba(34, 211, 238, 0.3); color: #22d3ee;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                                <path d="M2 8c0-3.31 2.69-6 6-6"></path>
+                                <path d="M22 8c0-3.31-2.69-6-6-6"></path>
+                            </svg>
+                            <span data-i18n="publik_badge">Automação de Marketing Neural</span>
+                        </div>
+                        <h3 class="feature-title" style="background: linear-gradient(to right, #e2e8f0, #22d3ee); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;"><span style="-webkit-text-fill-color: #22d3ee; text-shadow: 0 0 20px rgba(34, 211, 238, 0.5);">Publik</span></h3>
+                        <p class="feature-description" data-i18n="publik_desc">
+                            Extensão de inteligência focada em resultados de alto impacto. <strong style="color: #22d3ee;">Automação multiplataforma</strong> e
+                            algoritmos de alocação dinâmica de orçamento para maximização de ROI. Criação, gestão e
+                            escala
+                            em um único clique.
+                        </p>
+                        <ul class="feature-list">
+                            <li data-i18n="publik_list_1">Automação Multiplataforma</li>
+                            <li data-i18n="publik_list_2">Alocação Dinâmica de Orçamento</li>
+                            <li data-i18n="publik_list_3">Maximização de ROI com IA</li>
+                            <li data-i18n="publik_list_4">Criação e Escala em Um Clique</li>
+                        </ul>
+                        <a href="https://publik.clyrolabs.tech/" target="_blank" rel="noopener noreferrer" class="btn btn-cyan" style="background: linear-gradient(135deg, #0891b2, #22d3ee); border: none; box-shadow: 0 0 20px rgba(34, 211, 238, 0.3);">
+                            <span data-i18n="btn_maximize_results">Potencializar Resultados</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="feature-image-container tilt-effect" data-color="#22d3ee">
+                        <img src="/images/publik-logo-new.png" alt="Publik - Marketing Neural" class="feature-img-asset" loading="lazy"
+                            decoding="async" style="object-fit: contain; padding: 2rem; background: rgba(6, 182, 212, 0.03); border-radius: 1rem;">
+                        <div class="glow-effect" style="background: radial-gradient(circle, rgba(34, 211, 238, 0.2), rgba(6, 182, 212, 0.1), transparent 70%);">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    
+    <section class="mission" id="missao">
+        <div class="container">
+            <div class="mission-header animate-fade-up">
+                <div class="mission-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 6v6l4 2"></path>
+                    </svg>
+                    <span data-i18n="mission_badge">Nossa Missão</span>
+                </div>
+                <h2 class="mission-title">
+                    <span data-i18n="mission_title_1">Democratizar o Acesso</span><br>
+                    <span data-i18n="mission_title_2">à</span> <span class="text-gradient" data-i18n="mission_title_3">Tecnologia de Ponta</span>
+                </h2>
+                <p class="mission-description" data-i18n="mission_desc">
+                    Capacitando indivíduos e organizações a construir, gerir e prosperar no universo digital. Nosso
+                    usuário é impulsionado por IA para criar soluções Web3 sofisticadas, sustentáveis e lucrativas,
+                    tornando a inovação acessível a todos.
+                </p>
+            </div>
+
+            <div class="mission-cards animate-fade-up delay-1">
+                <div class="mission-card">
+                    <div class="mission-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M2 12h20"></path>
+                            <path
+                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="mission-card-title" data-i18n="mission_card_title_1">Acessibilidade</h3>
+                    <p class="mission-card-description" data-i18n="mission_card_desc_1">Tecnologia avançada ao alcance de todos</p>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                        </svg>
+                    </div>
+                    <h3 class="mission-card-title" data-i18n="mission_card_title_2">Inovação</h3>
+                    <p class="mission-card-description" data-i18n="mission_card_desc_2">Soluções revolucionárias para o futuro</p>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <circle cx="12" cy="12" r="6"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="mission-card-title" data-i18n="mission_card_title_3">Impacto</h3>
+                    <p class="mission-card-description" data-i18n="mission_card_desc_3">Transformando vidas através da tecnologia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    
+    <section class="cta-section" id="contato">
+        <div class="container">
+            <div class="cta-card animate-fade-up">
+                <div class="cta-logo-wrapper">
+                    <div class="logo-glow-container logo-glow-lg">
+                        <div class="logo-glow-ring"></div>
+                        <img src="/images/clyro-labs-logo-final.png" alt="Clyro Labs" class="styled-logo" />
+                    </div>
+                </div>
+
+                
+                <h2 class="cta-title">
+                    Pronto para <span class="text-gradient">Transformar</span><br>seu Negócio?
+                </h2>
+                <p class="cta-description">
+                    Junte-se a milhares de empresas que já estão usando nossas soluções de IA para revolucionar suas
+                    operações
+                </p>
+
+                
+                <form class="cta-form" id="cta-form">
+                    <div class="cta-input-group">
+                        <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m2 7 10 7 10-7"></path>
+                        </svg>
+                        <input type="email" placeholder="seu@email.com" required class="cta-input" aria-label="Seu e-mail" data-i18n-placeholder="email_placeholder">
+                        <button type="submit" class="btn-cta">
+                            <span data-i18n="cta_start">Começar Agora</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+
+                
+                <p class="cta-footer-text" data-i18n="cta_footer_text">Com 3 pontos, uma ideia vira negócio</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="partners">
+        <div class="container">
+            <h3 class="partners-title animate-fade-up" data-i18n="partners_title">Parceiros e Integrações</h3>
+            <div class="ecosystem-partner-highlight animate-fade-up">
+                <img src="/images/amcham-ecosystem-transparent.png" alt="Selo Startup do Ecossistema Amcham — Amcham Arena 2026" width="1080" height="1080" loading="lazy">
+                <div>
+                    <span class="feature-badge koda-feature-badge" data-i18n="amcham_partner_label">Parceria e apoio</span>
+                    <h4 data-i18n="amcham_partner_title">Startup do Ecossistema Amcham</h4>
+                    <p data-i18n="amcham_partner_desc">Reconhecimento Amcham Arena 2026. Inovação que cresce com o apoio do ecossistema.</p>
+                </div>
+            </div>
+            <div class="partners-grid animate-fade-up delay-1">
+                
+                <div class="partner-logo google-partner">
+                    <svg viewBox="0 0 24 24" class="partner-svg google-logo">
+                        <defs>
+                            <linearGradient id="google-hover-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#22c55e" stop-opacity="1" /> 
+                                <stop offset="100%" stop-color="#ec4899" stop-opacity="1" /> 
+                            </linearGradient>
+                        </defs>
+                        <g class="google-paths">
+                            <path
+                                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                            <path
+                                d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                            <path
+                                d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
+                            <path
+                                d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
+                        </g>
+                    </svg>
+                </div>
+
+                
+                <div class="partner-logo">
+                    <svg viewBox="0 0 24 24" class="partner-svg">
+                        <path
+                            d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                    </svg>
+                </div>
+
+                
+                <div class="partner-logo">
+                    <svg viewBox="0 0 24 24" class="partner-svg">
+                        <path
+                            d="M23.5 6.14a3 3 0 0 0-2.12-2.12C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.52A3 3 0 0 0 .5 6.14C0 8 0 12 0 12s0 4 .5 6.14a3 3 0 0 0 2.12 2.12c1.88.52 9.38.52 9.38.52s7.5 0 9.38-.52a3 3 0 0 0 2.12-2.12C24 16 24 12 24 12s0-4-.5-6.14zM9.54 15.57V8.43L15.82 12l-6.28 3.57z" />
+                    </svg>
+                </div>
+
+                
+                <div class="partner-logo">
+                    <img src="/images/amazon-logo.png" alt="Amazon" class="partner-img" loading="lazy">
+                </div>
+
+                
+                <div class="partner-logo">
+                    <img src="/images/oracle-logo.png" alt="Oracle" class="partner-img" loading="lazy">
+                </div>
+
+                
+                <div class="partner-logo">
+                    <img src="/images/founders-club-logo.png" alt="Founders Club" class="partner-img" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#inicio" class="footer-logo-link">
+                        <div class="logo-glow-container logo-glow-sm">
+                            <div class="logo-glow-ring"></div>
+                            <img src="/images/clyro-labs-logo-final.png" alt="Clyro Labs" class="styled-logo" />
+                        </div>
+                    </a>
+                    <p class="footer-tagline text-effect-metallic" data-i18n="footer_tagline">Inovação Além do Horizonte</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="/privacy.html" class="footer-link" data-i18n="footer_privacy">Privacidade</a>
+                    <a href="/terms.html" class="footer-link" data-i18n="footer_terms">Termos de Uso</a>
+                </div>
+
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/share/1916MChjm7/" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/clyrolabsai" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect width="4" height="12" x="2" y="9" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/clyrolabs.tech" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                        </svg>
+                    </a>
+                    <a href="https://www.youtube.com/@clyrolabsai" class="social-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z" />
+                            <polygon points="10 15 15 12 10 9" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright" data-i18n="footer_copyright">&copy; 2026 Clyro Labs. Todos os direitos reservados.</p>
+                <p class="footer-cnpj">
+                    CNPJ: <a href="https://cnpj.biz/65950163000180" target="_blank" rel="noopener noreferrer"
+                        class="cnpj-link">65.950.163/0001-80</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <div id="contact-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar">&times;</button>
+            <h3 class="modal-title" id="contact-title">Fale Conosco</h3>
+            <p class="modal-subtitle">Preencha os dados abaixo para que nossa equipe entre em contato.</p>
+
+            <form id="modal-form">
+                <input type="hidden" name="_subject" value="Novo Lead: Interesse Clyro Labs">
+                <div class="form-group">
+                    <label for="modal-email">Email</label>
+                    <input type="email" id="modal-email" name="Email_Corporativo" required readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="modal-name">Nome Completo</label>
+                    <input type="text" id="modal-name" name="Nome_Completo" placeholder="Seu nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="modal-phone">Telefone / WhatsApp</label>
+                    <input type="tel" id="modal-phone" name="Telefone_WhatsApp" placeholder="(XX) 9XXXX-XXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="modal-message" data-i18n="modal_label_4">Mensagem (Opcional)</label>
+                    <textarea id="modal-message" name="Mensagem_Detalhada" rows="3"
+                        placeholder="Como podemos ajudar?" data-i18n-placeholder="modal_placeholder_4"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full" data-i18n="modal_btn">
+                    Enviar Solicitação
+                </button>
+            </form>
+        </div>
+    </div>
+
+    
+    <div id="wa-widget" class="wa-widget">
+        
+        <div class="wa-chat-window" id="wa-chat-window">
+            <div class="wa-header">
+                <div class="wa-avatar">
+                    <img src="/src/assets/images/clyro-labs-logo-final.png" alt="Clyro Bot" loading="lazy">
+                    <div class="wa-status-dot"></div>
+                </div>
+                <div class="wa-header-info">
+                    <h4 class="wa-name">Clyro Assistant</h4>
+                    <span class="wa-status">Online agora</span>
+                </div>
+                <button class="wa-close-btn" id="wa-close-btn" aria-label="Fechar conversa">&times;</button>
+            </div>
+            <div class="wa-body">
+                <div class="wa-message received">
+                    Olá! 👋 Sou o assistente virtual da Clyro Labs.
+                </div>
+                <div class="wa-message received">
+                    Como posso ajudar você a transformar seu negócio hoje?
+                </div>
+            </div>
+            <div class="wa-footer">
+                <a href="https://wa.me/5583996310882?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20o%20assistente%20da%20Clyro%20Labs."
+                    target="_blank" rel="noopener" class="btn btn-primary btn-sm wa-start-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                        </path>
+                    </svg>
+                    <span data-i18n="wa_btn">Iniciar Conversa</span>
+                </a>
+            </div>
+        </div>
+
+        
+        <button class="wa-float-btn" id="wa-float-btn" aria-label="Abrir Chat">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+        </button>
+    </div>
+
+    
+    
+    
